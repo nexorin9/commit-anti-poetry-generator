@@ -1,0 +1,86 @@
+# Commit Anti-Poetry Generator 配置文件
+
+# GitHub API 配置
+github:
+  token: ""  # 可选：GitHub API Token
+  rate_limit: 100  # 速率限制（可选）
+
+# 文本随机化配置
+randomization:
+  # 单词打乱概率（0-1）
+  shuffle_probability: 0.7
+
+  # 术语替换概率（0-1）
+  replace_probability: 0.5
+
+  # 是否添加填充词
+  add_fillers: true
+
+  # 填充词数量
+  filler_count: 3
+
+  # 自定义填充词列表
+  custom_fillers:
+    - "quantum"
+    - "neural"
+    - "cyber"
+    - "matrix"
+    - "flux"
+    - "hyper"
+    - "void"
+    - "digital"
+    - "virtual"
+    - "augmented"
+
+  # 自定义技术术语替换
+  custom_replacements:
+    "fix": "quantum"
+    "bug": "neural"
+    "update": "cyber"
+    "add": "matrix"
+    "remove": "void"
+    "refactor": "flux"
+    "optimize": "hyper"
+    "test": "quantum"
+    "deploy": "neural"
+    "merge": "flux"
+    "commit": "cyber"
+    "push": "matrix"
+    "pull": "void"
+    "feature": "quantum"
+    "fix": "hyper"
+    "chore": "neural"
+    "docs": "cyber"
+    "style": "matrix"
+    "refactor": "flux"
+    "perf": "quantum"
+    "test": "neural"
+    "build": "cyber"
+    "ci": "matrix"
+    "revert": "void"
+    "hotfix": "hyper"
+
+# 输出配置
+output:
+  # 默认输出格式
+  format: "text"
+
+  # 是否输出原始提交信息
+  show_original: true
+
+  # 是否输出作者信息
+  show_author: true
+
+  # 是否输出日期
+  show_date: true
+
+  # 输出文件编码
+  encoding: "utf-8"
+
+# 其他配置
+general:
+  # 默认提交数量限制
+  default_limit: 10
+
+  # 是否启用调试模式
+  debug: false
